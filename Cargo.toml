@@ -1,0 +1,6 @@
+[package]
+name = "rust-habit-cli-6450"
+version = "0.1.2"
+edition = "2021"
+
+[dependencies]
